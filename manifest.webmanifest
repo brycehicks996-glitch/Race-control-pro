@@ -1,0 +1,9 @@
+{
+  "name": "Race Control Pro — ZX-6R Racing",
+  "short_name": "Race Control",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090c10",
+  "theme_color": "#0b0e12",
+  "description": "Trackside racing logbook, lap timer, setup, tire, maintenance and race weekend manager."
+}
