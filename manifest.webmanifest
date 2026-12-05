@@ -1,9 +1,24 @@
 {
   "name": "Race Control Pro — ZX-6R Racing",
   "short_name": "Race Control",
+  "id": "./",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#090c10",
-  "theme_color": "#0b0e12",
-  "description": "Trackside racing logbook, lap timer, setup, tire, maintenance and race weekend manager."
+  "display_override": [
+    "standalone",
+    "fullscreen"
+  ],
+  "orientation": "any",
+  "background_color": "#090d11",
+  "theme_color": "#090d11",
+  "description": "Trackside racing logbook, lap timer, setup, tire, maintenance and race weekend manager.",
+  "icons": [
+    {
+      "src": "./icons/race-control-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
